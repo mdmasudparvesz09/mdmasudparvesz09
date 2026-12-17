@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="./assets/header.svg" alt="Md Masud Parvez" width="100%"/>
+  <img src="./assets/banner.svg" alt="Md Masud Parvez" width="100%"/>
 </p>
 
 <p align="center">
